@@ -1,22 +1,10 @@
-เช็คชื่อ 
-Week 4 https://forms.gle/3Apfu8EHiadf1JMv7
+# B6615406 Thamonwan Kroenkratok
+
+## Jenkins 
+
+![alt text](image.png)
 
 
-#Install ingress
-```
-kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.8.2/deploy/static/provider/cloud/deploy.yaml
-```
+## Grafana
 
-# Home work Week 4
-1. Deploy Jenkins and Grafana on kubernetes.
-2. Create github repo with https://github.com/user-name/b5124817-xxxxx
-   - Create folder jenkins and grafana
-   - Add file
-     - deployment.yaml
-     - service.yaml
-     - pv.yaml
-     - pvc.yaml
-     - ingress.yaml
-     - Screen capture web browser
-   - if deploy fail -> capture log on kubernetes and write detail of error.
-3. Don't forget map domain in file hosts.
+![alt text](image-1.png)
